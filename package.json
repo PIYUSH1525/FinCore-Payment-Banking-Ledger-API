@@ -1,0 +1,23 @@
+{
+  "name": "fincore-payment-banking-ledger-api",
+  "version": "1.0.0",
+  "description": "A highly reliable core banking backend and payment ledger system featuring ACID-compliant transactions, idempotency keys, and dynamic balance computation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PIYUSH1525/FinCore-Payment-Banking-Ledger-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PIYUSH1525/FinCore-Payment-Banking-Ledger-API/issues"
+  },
+  "homepage": "https://github.com/PIYUSH1525/FinCore-Payment-Banking-Ledger-API#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
